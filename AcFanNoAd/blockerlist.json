@@ -1,0 +1,7 @@
+[
+  {"trigger":{"url-filter":"/api/(all/)?ad/"},"action":{"type":"block"}},
+  {"trigger":{"url-filter":"/api/web-ad-sdk/"},"action":{"type":"block"}},
+  {"trigger":{"url-filter":"/ad/rental/"},"action":{"type":"block"}},
+  {"trigger":{"url-filter":"/ssp/"},"action":{"type":"block"}},
+  {"trigger":{"url-filter":".*","if-domain":["*5z34o8cy.work"]},"action":{"type":"css-display-none","selector":".ad,.banner,.searchAd,.remote-widget-slot,.play-start-cover,[class*='AdBanner'],[class*='advert'],iframe[src*='/ad/']"}}
+]

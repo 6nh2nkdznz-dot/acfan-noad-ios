@@ -1,0 +1,39 @@
+name: AcFanNoAd
+options:
+  bundleIdPrefix: local.acfan
+  deploymentTarget:
+    iOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+targets:
+  AcFanNoAd:
+    type: application
+    platform: iOS
+    sources:
+      - AcFanNoAd
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.acfan.noad
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGNING_ALLOWED: "NO"
+    info:
+      path: AcFanNoAd/Info.plist
+      properties:
+        CFBundleDisplayName: AcFan 净版
+        CFBundleShortVersionString: "1.0"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIRequiresFullScreen: true
+schemes:
+  AcFanNoAd:
+    build:
+      targets:
+        AcFanNoAd: all
+    archive:
+      config: Release
