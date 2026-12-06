@@ -38,18 +38,15 @@ acfan-ios/
 iOS 的 arm64 Mach-O 只能用 Xcode（macOS）编。本机是 Windows，产不出 ipa 二进制，
 所以配好了 GitHub Actions：**公开仓库的 macOS runner 免费**，push 上去自动出包。
 
-1. 在 GitHub 建一个**公开**空仓库（如 `acfan-noad-ios`）；
-2. 把本目录推上去：
+已推送到 `github.com/6nh2nkdznz-dot/acfan-noad-ios`（用本机存储的 GitHub 凭证直接建仓 + 推送，
+Actions 自动开跑）。仓库页 → **Actions** → 最新一次 `build-ipa` → 底部 **Artifacts** 下载
+`AcFanNoAd-unsigned-ipa.zip`，解压得到 **AcFanNoAd-unsigned.ipa**。
 
-   ```
-   cd D:\dsh\acfan-mod\acfan-ios
-   git remote add origin https://github.com/<你的用户名>/acfan-noad-ios.git
-   git push -u origin master
-   ```
+以后改动只需在 `acfan-ios/` 里 `git commit` 再 push，构建自动重跑：
 
-3. push 后 Actions 自动开跑（约排队 2–5 分钟 + 构建 3–6 分钟）；
-   进入仓库 **Actions** 页 → 点最新一次 `build-ipa` → 页面底部 **Artifacts** 下载
-   `AcFanNoAd-unsigned-ipa.zip`，解压得到 **AcFanNoAd-unsigned.ipa**。
+```
+git push https://github.com/6nh2nkdznz-dot/acfan-noad-ios.git master
+```
 
 不想开公开仓库也行：私有仓库每月有 2000 免费分钟额度，够用一年。
 
